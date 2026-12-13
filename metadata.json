@@ -1,0 +1,6 @@
+{
+  "name": "ONTOP CV Studio",
+  "description": "Trình tạo và chỉnh sửa CV chuẩn Tập đoàn ONTOP với bản xem trước khổ A4 trực tiếp và xuất file PDF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
